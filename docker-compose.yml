@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    container_name: php-bookstore
+    ports:
+      - "8087:80"
+    networks:
+      - docker-users_default
+
+networks:
+  docker-users_default:
+    external: true
